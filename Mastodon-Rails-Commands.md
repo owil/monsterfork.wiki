@@ -1,8 +1,10 @@
 Monsterfork specific Mastodon rails commands
 make sure bundle is updated and ruby is also updated.
 
-# To re-announce your instance actor to all allow-listed instance:
+These commands assume the environment is production. Change it to the environment you're using.
+
+To re-announce your instance actor to all allow-listed instance:
 $ RAILS_ENV=production bundle exec rails monsterfork:announce_instance_actor
 
-# To re-download the allow-listed application actors (instance actors, relays, etc.) your server knows about:
+To re-download the allow-listed application actors (instance actors, relays, etc.) your server knows about:
 $ RAILS_ENV=production bundle exec rails monsterfork:refresh_application_actors
