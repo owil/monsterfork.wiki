@@ -9,6 +9,6 @@ RAILS_ENV=production bundle exec rails db:migrate
 RAILS_ENV=production bundle exec rails assets:precompile
 
 ## Helpful installation instructions (may need to adapt these somewhat, but they are helpful guides):
-https://docs.joinmastodon.org/admin/install/
-https://github.com/hometown-fork/hometown/wiki/Initial-migration
-https://glitch-soc.github.io/docs/
+* https://docs.joinmastodon.org/admin/install/
+* https://github.com/hometown-fork/hometown/wiki/Initial-migration
+* https://glitch-soc.github.io/docs/
