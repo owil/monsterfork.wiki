@@ -1,0 +1,6 @@
+Some differences in Monsterfork from Glitch-soc Mastodon include the following
+
+* Federated posts with Public visibility will become Unlisted when it goes to a remote server unless the post contains hashtags.
+* Monsterfork understands commands on a line that start with a hashbang (#!).
+* Using `#!federate on` in a post will federate the post regardless of the local-only web interface toggle. Using `#!federate off` in a post will make the post local-only regardless of the local-only toggle. This command is usable in mobile or desktop applications that do not have a local-only toggle.
+* Initially using the `#!I am Name Name displayed here as a signature` will sign posts with `- Name displayed here as a signature`, and any future posts that use `#!I am Name` will have that same signature unless you change it using the same initial process. The same goes for `#!We are Names Names displayed here as a signature` creating a signature on the post that says `- Names displayed here as a signature` and being reusable with `#!We are Names`.
